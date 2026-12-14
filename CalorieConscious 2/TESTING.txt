@@ -1,0 +1,16 @@
+Development checks: Java compilation (Java 17 target), JavaScript syntax and shell syntax passed. SQLite schema and queries tested separately using Python SQLite. Full Java/JDBC and browser testing not completed because dependency download is unavailable in the build environment.
+Record actual results after testing locally:
+Test | Expected result | Actual result
+Add Apple, 95, Fruit and vegetables | Saved with category | Pending
+Add Rice, 200, Grains | Total 295 | Pending
+Blank name or negative calories | Rejected | Pending
+Edit Rice to 210 | Total 305 | Pending
+Delete Apple | Total 210 | Pending
+Cancel delete | Record remains | Pending
+Change date | Only selected date shown | Pending
+Restart server | Records retained | Pending
+Clear selected date | Other dates unaffected | Pending
+Tab through controls | Visible focus and logical order | Pending
+VoiceOver | Labels and table headings announced | Pending
+Narrow browser window | Form usable and table scrolls | Pending
+Safari and Chrome | Features work in both | Pending
